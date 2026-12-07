@@ -71,6 +71,8 @@ all options.
 
 ## Sample output
 
+Illustrative lab output, not captured results.
+
 ```
 Tablespace utilization - warn >= 85%, critical >= 95%
 
@@ -86,6 +88,10 @@ SYSTEM                              910        700        210      76.9   OK
 - Oracle 11g or later. The scripts use `DBA_TABLESPACE_USAGE_METRICS`, `V$INSTANCE`, `V$DATABASE`, `V$SESSION`, `V$RECOVERY_FILE_DEST`, and `V$RMAN_BACKUP_JOB_DETAILS`.
 - Run with a user that can read the data dictionary (`/ as sysdba` for the health check).
 - Database names, hosts, and paths in examples are fictional lab values. Point the scripts at your own environment.
+
+## Testing
+
+Syntax and logic reviewed manually; the Bash runner's argument paths were tested. The SQL has not been executed against a live Oracle instance, and the sample output above is illustrative lab output, not captured results.
 
 ## Safety notes
 
